@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandip Chaudhary | BIT 4th Year Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #f4f6fb;
+            color: #222;
+        }
+        header {
+            background: #2d3e50;
+            color: #fff;
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+        }
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            margin-top: 1rem;
+        }
+        nav {
+            margin: 1.5rem 0;
+        }
+        nav a {
+            color: #2d3e50;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #0077b6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+            padding: 2rem 2.5rem;
+        }
+        h2 {
+            color: #0077b6;
+            margin-top: 0;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .skill {
+            background: #e3f2fd;
+            color: #1565c0;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            font-size: 1rem;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .project {
+            background: #f1f8e9;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 1px 4px rgba(44,62,80,0.06);
+        }
+        .project h3 {
+            margin-top: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem 0 1rem 0;
+            color: #888;
+            font-size: 1rem;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 1rem; }
+            nav { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="sandy.JPG" alt="Sandip Chaudhary" class="profile-img">
+        <h1>Sandip Chaudhary</h1>
+        <p>BIT 4th Year, 8th Semester Student</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm <b>Sandip Chaudhary</b>, a passionate Bachelor in Information Technology (BIT) student at Tribhuvan University, currently in my 8th semester. I enjoy building web applications, learning new technologies, and collaborating on innovative projects. My interests include software development, UI/UX design, and data analysis.
+            </p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Python</span>
+                <span class="skill">C Programming</span>
+                <span class="skill">MySQL</span>
+                <span class="skill">React</span>
+                <span class="skill">Git</span>
+                <span class="skill">UI/UX</span>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Student Management System</h3>
+                    <p>A web application to manage student records, attendance, and grades. Built with HTML, CSS, JavaScript, and MySQL.</p>
+                </div>
+                <div class="project">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>This portfolio website to showcase my skills, projects, and achievements. Designed with a modern responsive layout.</p>
+                </div>
+                <div class="project">
+                    <h3>Library Management System</h3>
+                    <p>Developed a system for managing library books, members, and transactions using Python and MySQL.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:sandipchaudhary@email.com">sandipchaudhary@email.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/sandipchaudhary" target="_blank">linkedin.com/in/sandipchaudhary</a></p>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025 Sandip Chaudhary | BIT 4th Year Portfolio
+    </footer>
+</body>
+</html>
